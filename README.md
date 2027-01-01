@@ -6,6 +6,14 @@ An app is more than its code. It also needs a phone to test on, an admin panel a
 
 **[Open Znole IDE](https://ide.znolestudio.com/)** &nbsp; [Start inside a finished app](https://znolestudio.com/znole-tools/ide/?app=food) &nbsp; [Follow a guide](https://ide.znolestudio.com/build/)
 
+## One tap, traced to the line that caused it
+
+An order for three plates is placed and one plate is charged. There is no error and no warning. X-Ray follows the tap through 40 lines of code and the three rows they changed, and arrives at the line where the quantity was never multiplied. Every figure in the film comes from the running app.
+
+https://github.com/user-attachments/assets/f5bfbe29-11f0-4e2b-8cc7-dbcf86b362cf
+
+
+
 ## Order on the phone, read it in the table
 
 <img src="assets/ide-order.webp" alt="An order being placed on the phone, beside the code, the admin panel and the dishes table" width="100%">
